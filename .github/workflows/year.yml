@@ -1,0 +1,30 @@
+name: Redraw the year
+
+on:
+  schedule:
+    - cron: "40 17 * * *"   # 23:40 в Бишкеке
+  workflow_dispatch:         # ручной запуск из вкладки Actions
+  push:
+    branches: [main]
+    paths: ["scripts/**"]
+
+permissions:
+  contents: write
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Draw
+        run: python3 scripts/year.py && python3 scripts/static.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}   # временный ключ самого GitHub, личный токен не нужен
+      - name: Save
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets
+          git diff --cached --quiet && exit 0
+          git commit -m "Redraw the year"
+          git push

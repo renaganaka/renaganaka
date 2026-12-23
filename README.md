@@ -1,108 +1,45 @@
-<!-- ============================================================= -->
-<!--                          HEADER                               -->
-<!-- ============================================================= -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Rashid%20Agalykov&fontSize=54&fontColor=ffffff&fontAlignY=36&desc=Fullstack%20Developer%20%E2%80%A2%20React%20%C2%B7%20TypeScript%20%C2%B7%20Python%20%C2%B7%20Django&descAlignY=58&descSize=18&animation=fadeIn" alt="header"/>
+<!-- Картинки: scripts/year.py перерисовывает шапку каждую ночь, scripts/static.py рисует остальное. -->
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=38BDAE&center=true&vCenter=true&width=600&lines=Fullstack+Developer+from+Kyrgyzstan+%F0%9F%87%B0%F0%9F%87%AC;React+%2B+TypeScript+on+the+front;Python+%2B+Django+%2B+DRF+on+the+back;SQL+%7C+PostgreSQL+for+data;AI-assisted+dev+with+Claude+%26+GPT" alt="typing"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/renaganaka/renaganaka/main/assets/year-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/renaganaka/renaganaka/main/assets/year-light.svg">
+  <img alt="Bishkek under the Ala-Too mountains, drawn from my GitHub contributions" src="https://raw.githubusercontent.com/renaganaka/renaganaka/main/assets/year-light.svg" width="100%">
+</picture>
+
+<sub>A year of my work. Every window is a day, lit when I contributed. Every peak is a week, and the pale range behind is last year. The month under the crane is still being built. <a href="https://github.com/renaganaka/renaganaka/blob/main/scripts/year.py">A script</a> redraws it every night.</sub>
+
+I'm a fullstack developer at KeyDev in Bishkek. I build products from the database to the phone app and take them to the App Store and Google Play. Claude and GPT are part of my daily work.
+
+Я фуллстек-разработчик в KeyDev, живу в Бишкеке. Делаю продукты от базы данных до мобильного приложения и выпускаю их в App Store и Google Play. Каждый день работаю с Claude и GPT.
+
+### Fullstack, floor by floor
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/renaganaka/renaganaka/main/assets/house-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/renaganaka/renaganaka/main/assets/house-light.svg">
+  <img alt="Phone: Ionic, Capacitor. Web: Angular, React, TypeScript. API: Python, Django, DRF. Data: PostgreSQL, Redis, Docker" src="https://raw.githubusercontent.com/renaganaka/renaganaka/main/assets/house-light.svg" width="100%">
+</picture>
+
+### What I work on
+
+<p>
+<a href="https://apps.apple.com/kg/app/insaf-finance/id6747817894"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/renaganaka/renaganaka/main/assets/insaf-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/renaganaka/renaganaka/main/assets/insaf-light.svg"><img alt="Insaf Finance: finance app in the App Store and Google Play. Angular, Ionic, Django" src="https://raw.githubusercontent.com/renaganaka/renaganaka/main/assets/insaf-light.svg" width="415"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/renaganaka/renaganaka/main/assets/kai-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/renaganaka/renaganaka/main/assets/kai-light.svg"><img alt="KAI Career: job portal for students and companies. React, TypeScript, Django" src="https://raw.githubusercontent.com/renaganaka/renaganaka/main/assets/kai-light.svg" width="415"></picture>
 </p>
 
-<p align="center">
-  <a href="https://t.me/renaganaka"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
-  <a href="mailto:renaganaka@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://keydev.kg"><img src="https://img.shields.io/badge/keydev.kg-0F2027?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
-  <img src="https://komarev.com/ghpvc/?username=renaganaka&style=for-the-badge&color=38BDAE&label=PROFILE+VIEWS" alt="views"/>
+<sub>Insaf Finance: <a href="https://apps.apple.com/kg/app/insaf-finance/id6747817894">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.insaffinance.app">Google Play</a></sub>
+
+More projects, most of them sold and in use:
+
+- **Wildberries bot.** Built entirely by me. A warehouse changes a price in a Google Sheet, the bot updates every listing in every seller account. I connected 8 warehouses, each with more than 90 accounts. FastAPI, PostgreSQL, Redis, Celery, React.
+- **[BC Card Kyrgyzstan](https://bckg.kg).** A payment company's website in three languages, built with the KeyDev team. Django, Wagtail.
+- **My Company.** Task boards, chat, knowledge base and daily reports for the KeyDev team. Django, React, TypeScript.
+- **Seller tools.** An Excel to Wildberries listing uploader, a Windows price list processor, a FunPay parser. Python.
+
+### Where to find me
+
+<p>
+<a href="https://renaganaka.github.io"><img src="https://raw.githubusercontent.com/renaganaka/renaganaka/main/assets/site.svg" width="274" alt="Website: renaganaka.github.io"></a>
+<a href="https://t.me/renaganaka"><img src="https://raw.githubusercontent.com/renaganaka/renaganaka/main/assets/telegram.svg" width="274" alt="Telegram: @renaganaka"></a>
+<a href="mailto:renaganaka@gmail.com"><img src="https://raw.githubusercontent.com/renaganaka/renaganaka/main/assets/email.svg" width="274" alt="Email: renaganaka@gmail.com"></a>
 </p>
-
-<br/>
-
-<!-- ============================================================= -->
-<!--                          ABOUT                                -->
-<!-- ============================================================= -->
-<h2 align="center">👋 About me · Обо мне</h2>
-
-<p align="center">
-🇷🇺 &nbsp;Fullstack-разработчик из Бишкека. Собираю продукты целиком: интерфейсы на <b>React / TypeScript</b> и серверную часть на <b>Python / Django / DRF</b> поверх <b>SQL</b>-баз.<br/>
-AI-инструменты (<b>Claude</b>, <b>GPT</b>) — часть моего ежедневного процесса: от кодогенерации до продуктовых LLM-фич.
-</p>
-
-<p align="center">
-🇬🇧 &nbsp;Fullstack developer based in Bishkek. I build products end to end — <b>React / TypeScript</b> frontends and <b>Python / Django / DRF</b> backends on <b>SQL</b> databases.<br/>
-AI tools (<b>Claude</b>, <b>GPT</b>) are part of my daily workflow, from code generation to shipping LLM-powered features.
-</p>
-
-<p align="center">
-  <code>🔭 Building REST APIs with DRF</code> &nbsp;
-  <code>🤖 Integrating LLMs into products</code> &nbsp;
-  <code>🌱 Deepening PostgreSQL & system design</code>
-</p>
-
-<br/>
-
-<!-- ============================================================= -->
-<!--                        TECH STACK                             -->
-<!-- ============================================================= -->
-<h2 align="center">🧩 Tech Stack</h2>
-
-<p align="center"><b>Frontend</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,react,redux,scss,html,css&theme=dark" alt="frontend"/>
-</p>
-
-<p align="center"><b>Backend &nbsp;·&nbsp; Database</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,django,postgres,sqlite&theme=dark" alt="backend"/>
-</p>
-
-<p align="center"><b>AI / LLM</b></p>
-<p align="center">
-  <img src="https://img.shields.io/badge/OpenAI_GPT-412991?style=for-the-badge&logo=openai&logoColor=white" alt="gpt"/>
-  <img src="https://img.shields.io/badge/Anthropic_Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="claude"/>
-</p>
-
-<p align="center"><b>Tooling</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,docker,postman,figma,vscode&theme=dark" alt="tools"/>
-</p>
-
-<br/>
-
-<!-- ============================================================= -->
-<!--                     GITHUB METRICS (static)                   -->
-<!-- ============================================================= -->
-<h2 align="center">📊 GitHub Metrics</h2>
-
-<p align="center">
-  <!-- Генерируется GitHub Action (см. .github/workflows/metrics.yml).
-       Грузится всегда, т.к. это статичный SVG в репозитории. -->
-  <img width="100%" src="./github-metrics.svg" alt="metrics"/>
-</p>
-
-<h2 align="center">🔥 Contribution Graph</h2>
-
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=renaganaka&bg_color=0D1117&color=38BDAE&line=38BDAE&point=ffffff&area=true&hide_border=true" alt="activity graph"/>
-</p>
-
-<!-- ============================================================= -->
-<!--                           SNAKE                               -->
-<!-- ============================================================= -->
-<p align="center">
-  <img width="95%" src="https://raw.githubusercontent.com/renaganaka/renaganaka/output/snake.svg" alt="snake"/>
-</p>
-
-<br/>
-
-<!-- ============================================================= -->
-<!--                          QUOTE                                -->
-<!-- ============================================================= -->
-<h2 align="center">💡 Dev Quote</h2>
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="quote"/>
-</p>
-
-<!-- ============================================================= -->
-<!--                          FOOTER                               -->
-<!-- ============================================================= -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=120&section=footer" alt="footer"/>
